@@ -1,0 +1,113 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 1.8rem;
+}
+
+.theme-btn {
+    background-color: #ffffff;
+    color: #1e3a8a;
+    border: none;
+    padding: 8px 16px;
+    margin-top: 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+main {
+    max-width: 850px;
+    margin: 25px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #1e3a8a;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+    text-align: right;
+}
+
+th {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+.practical-box {
+    background-color: #eff6ff;
+    border-right: 5px solid #1e3a8a;
+    padding: 15px 20px;
+    border-radius: 6px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e2e8f0;
+    margin-top: 30px;
+    font-size: 0.9rem;
+}
+
+/* تنسيق الوضع الليلي (Dark Mode) */
+body.dark-mode {
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+body.dark-mode main {
+    background-color: #1e293b;
+}
+
+body.dark-mode h2 {
+    color: #60a5fa;
+    border-bottom-color: #334155;
+}
+
+body.dark-mode .practical-box {
+    background-color: #172554;
+    border-right-color: #60a5fa;
+}
+
+body.dark-mode td {
+    border-color: #334155;
+}
+
+body.dark-mode footer {
+    background-color: #1e293b;
+    color: #94a3b8;
+}
